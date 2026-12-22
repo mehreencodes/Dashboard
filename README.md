@@ -5,7 +5,7 @@
 ![React](https://img.shields.io/badge/React-3b6cff?style=for-the-badge&logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-7c5cff?style=for-the-badge&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-22d3ee?style=for-the-badge&logo=tailwindcss&logoColor=white)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-050b1a?style=for-the-badge&logo=netlify&logoColor=22d3ee)]https://dashboard-weld-nine-32.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-050b1a?style=for-the-badge&logo=netlify&logoColor=22d3ee)(https://dashboard-weld-nine-32.vercel.app/)
 
 📍 Built by Mehreen Khalid · Punjab, Pakistan
 
